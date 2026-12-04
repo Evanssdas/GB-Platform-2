@@ -1,18 +1,18 @@
 {
   "workflow_revision": "review-grading-v1",
-  "delivery_date": "2026-12-02",
+  "delivery_date": "2026-12-03",
   "model_version": "core-12m-operational-v1",
   "actual_revision": "initial",
-  "github_run_id": "47100346584",
+  "github_run_id": "47395680971",
   "github_run_attempt": "1",
   "grading_metrics": {
     "actual_periods": 48,
     "graded_periods": 48,
-    "model_mae_gbp_mwh": 129.5744115168912,
-    "model_rmse_gbp_mwh": 134.7588616788779,
-    "model_bias_gbp_mwh": -129.5744115168912,
-    "persistence_mae_gbp_mwh": 37.56791666666667,
-    "improvement_percent": -244.90709896580512,
+    "model_mae_gbp_mwh": 173.29996019577175,
+    "model_rmse_gbp_mwh": 179.33371014085716,
+    "model_bias_gbp_mwh": -173.29996019577175,
+    "persistence_mae_gbp_mwh": 81.11270833333333,
+    "improvement_percent": -113.65327795934783,
     "p10_p90_coverage": 0.0,
     "actual_negative_periods": 0
   },
@@ -22,22 +22,22 @@
     "mode": "shadow_only",
     "metrics": {
       "model_version": "core-12m-operational-v1",
-      "graded_periods": 3794,
-      "comparable_persistence_periods": 3794,
-      "graded_delivery_days": 79,
+      "graded_periods": 3842,
+      "comparable_persistence_periods": 3842,
+      "graded_delivery_days": 80,
       "first_delivery_date": "2026-08-01",
-      "last_delivery_date": "2026-12-02",
-      "model_mae_gbp_mwh": 66.89625091963998,
-      "persistence_mae_gbp_mwh": 44.14784659989457,
-      "improvement_percent": -51.52777784590684,
-      "p10_p90_coverage": 0.08170795993674222,
+      "last_delivery_date": "2026-12-03",
+      "model_mae_gbp_mwh": 68.22560491371972,
+      "persistence_mae_gbp_mwh": 44.6096668401874,
+      "improvement_percent": -52.939059505052136,
+      "p10_p90_coverage": 0.08068714211348256,
       "minimum_lead_hours": 1.4666666666666666
     },
     "gates": {
       "minimum_shadow_days": {
         "passed": true,
         "required": 30,
-        "observed": 79
+        "observed": 80
       },
       "consecutive_delivery_days": {
         "passed": false,
@@ -101,7 +101,7 @@
       "beats_persistence": {
         "passed": false,
         "required_improvement_percent": 5.0,
-        "observed_improvement_percent": -51.52777784590684
+        "observed_improvement_percent": -52.939059505052136
       },
       "interval_coverage": {
         "passed": false,
@@ -109,7 +109,7 @@
           0.7,
           0.9
         ],
-        "observed": 0.08170795993674222
+        "observed": 0.08068714211348256
       }
     },
     "warning": "Passing this software gate supports controlled human review; it is not financial advice or an autonomous trading authorisation."
