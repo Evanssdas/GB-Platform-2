@@ -6,17 +6,17 @@ This folder is the human-readable review layer. The append-only files under `liv
 
 - **Mode:** `shadow_only`
 - **Deployment ready:** `False`
-- **Graded days:** 80 / 30
-- **Model MAE:** 68.23 GBP/MWh
-- **Persistence MAE:** 44.61 GBP/MWh
-- **Improvement:** -52.94%
-- **P10–P90 coverage:** 0.081
+- **Graded days:** 81 / 30
+- **Model MAE:** 69.39 GBP/MWh
+- **Persistence MAE:** 44.69 GBP/MWh
+- **Improvement:** -55.25%
+- **P10–P90 coverage:** 0.080
 
 ## Latest daily results
 
 | Delivery date | P50 mean | VaR | Expected shortfall | Model MAE | Persistence MAE | Improvement | Coverage |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 2026-12-04 | 95.84 | 8,875.53 | 10,166.37 | — | — | — | — |
+| 2026-12-04 | 95.84 | 8,875.53 | 10,166.37 | 162.41 | 51.50 | -215.35% | 0.000 |
 | 2026-12-03 | — | — | — | 173.30 | 81.11 | -113.65% | 0.000 |
 | 2026-12-02 | — | — | — | 129.57 | 37.57 | -244.91% | 0.000 |
 | 2026-11-25 | — | — | — | 119.12 | 18.89 | -530.70% | 0.000 |
@@ -42,4 +42,4 @@ This folder is the human-readable review layer. The append-only files under `liv
 - [`daily/`](daily): permanent detailed JSON records grouped by delivery date.
 
 Registered forecast runs: **77**  
-Registered grading runs: **81**
+Registered grading runs: **82**
