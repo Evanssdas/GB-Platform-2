@@ -16,6 +16,7 @@ This folder is the human-readable review layer. The append-only files under `liv
 
 | Delivery date | P50 mean | VaR | Expected shortfall | Model MAE | Persistence MAE | Improvement | Coverage |
 |---|---:|---:|---:|---:|---:|---:|---:|
+| 2026-12-09 | 218.67 | 15,406.38 | 18,677.04 | — | — | — | — |
 | 2026-12-04 | 95.84 | 8,875.53 | 10,166.37 | 162.41 | 51.50 | -215.35% | 0.000 |
 | 2026-12-03 | — | — | — | 173.30 | 81.11 | -113.65% | 0.000 |
 | 2026-12-02 | — | — | — | 129.57 | 37.57 | -244.91% | 0.000 |
@@ -29,7 +30,6 @@ This folder is the human-readable review layer. The append-only files under `liv
 | 2026-10-12 | 74.65 | 10,541.42 | 12,604.02 | 79.85 | 82.82 | 3.58% | 0.000 |
 | 2026-10-11 | 80.31 | 12,433.82 | 14,285.30 | 78.49 | 101.49 | 22.66% | 0.000 |
 | 2026-10-10 | 24.32 | 4,860.34 | 6,535.18 | 56.93 | 75.16 | 24.26% | 0.146 |
-| 2026-10-09 | 31.72 | 6,664.75 | 8,352.29 | 28.23 | 102.15 | 72.37% | 0.312 |
 
 ## Files
 
@@ -41,5 +41,5 @@ This folder is the human-readable review layer. The append-only files under `liv
 - [`latest_deployment_gate.json`](latest_deployment_gate.json): latest deployment-gate state.
 - [`daily/`](daily): permanent detailed JSON records grouped by delivery date.
 
-Registered forecast runs: **77**  
+Registered forecast runs: **78**  
 Registered grading runs: **82**
