@@ -1,0 +1,42 @@
+{
+  "workflow_revision": "shadow-risk-report-v1",
+  "model_version": "core-12m-operational-v1",
+  "delivery_date": "2026-12-11",
+  "issue_time_utc": "2026-12-10T03:42:33.877589+00:00",
+  "github_run_id": "48466382938",
+  "github_run_attempt": "1",
+  "monte_carlo_scenarios": 1000,
+  "position_mwh": 100.0,
+  "confidence_level": 0.95,
+  "period_count": 48,
+  "expected_period_count": 48,
+  "p50_daily_min_gbp_mwh": 204.1536206807907,
+  "p50_daily_max_gbp_mwh": 234.21910299755308,
+  "p50_daily_mean_gbp_mwh": 217.1441842537258,
+  "probability_any_negative_period": 0.0,
+  "component_sources": {
+    "demand_mw": "fallback_d7",
+    "embedded_wind_mw": "model",
+    "embedded_solar_mw": "model",
+    "transmission_wind_mw": "model",
+    "nuclear_mw": "fallback_d7",
+    "net_import_mw": "model",
+    "inertia_gvas": "model"
+  },
+  "component_point_values_clipped_at_zero": {
+    "demand_mw": 0,
+    "embedded_wind_mw": 0,
+    "embedded_solar_mw": 12,
+    "transmission_wind_mw": 0,
+    "nuclear_mw": 0,
+    "net_import_mw": 0,
+    "inertia_gvas": 0
+  },
+  "risk_gbp": {
+    "scenario_var": 3096.9680439989907,
+    "expected_shortfall": 5761.650028405469,
+    "worst_loss": 12025.627548180666,
+    "best_profit": 28292.63903041379
+  },
+  "source_artifact_path": "outputs/shadow/forecast/daily_report.json"
+}

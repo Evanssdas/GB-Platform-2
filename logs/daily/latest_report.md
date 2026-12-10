@@ -1,20 +1,20 @@
-# GB day-ahead market report — 2026-12-09
+# GB day-ahead market report — 2026-12-11
 
 **Model:** `core-12m-operational-v1`  
 **Profile:** `core_without_battery`  
-**Issue time:** `2026-12-08T02:37:11.486900+00:00`  
+**Issue time:** `2026-12-10T03:42:33.877589+00:00`  
 **Monte Carlo scenarios:** `1,000`  
 **Settlement periods:** `48`
 
 ## Executive summary
 
-- P50 price range: **£186.93–£238.49/MWh**; daily mean **£218.67/MWh**.
-- Peak demand: **40,603 MW** at **2026-12-09 17:30 GMT**.
-- Peak residual demand after nuclear: **25,267 MW** at **2026-12-09 18:30 GMT**.
-- Scenario VaR for the illustrative 100 MWh position: **£15,406.38**.
-- Expected Shortfall: **£18,677.04**.
-- Maximum volume under the VaR limit: **64.91 MWh**.
-- Conservative binding maximum under both VaR and Expected Shortfall: **53.54 MWh**.
+- P50 price range: **£204.15–£234.22/MWh**; daily mean **£217.14/MWh**.
+- Peak demand: **39,032 MW** at **2026-12-11 17:00 GMT**.
+- Peak residual demand after nuclear: **25,825 MW** at **2026-12-11 17:30 GMT**.
+- Scenario VaR for the illustrative 100 MWh position: **£3,096.97**.
+- Expected Shortfall: **£5,761.65**.
+- Maximum volume under the VaR limit: **322.90 MWh**.
+- Conservative binding maximum under both VaR and Expected Shortfall: **173.56 MWh**.
 
 > Position limits are illustrative paper-risk outputs, not autonomous trading authorisation or financial advice.
 
@@ -28,11 +28,11 @@
 
 | metric | value | unit |
 |---|---|---|
-| Demand energy | 791,076.5 | MWh |
-| Total wind energy | 361,509.0 | MWh |
-| Solar energy | 9,349.3 | MWh |
-| Nuclear energy | 99,028.0 | MWh |
-| Net import energy | 69,454.6 | MWh |
+| Demand energy | 795,914.5 | MWh |
+| Total wind energy | 251,535.7 | MWh |
+| Solar energy | 17,729.1 | MWh |
+| Nuclear energy | 97,646.5 | MWh |
+| Net import energy | 56,942.5 | MWh |
 
 ### Component forecast sources
 
@@ -75,15 +75,15 @@ The position limit uses the explicitly labelled paper assumptions below. Risk is
 | Daily risk budget | 10,000.00 | GBP |
 | Confidence level | 95.00 | % |
 | Reference position | 100.00 | MWh |
-| Scenario VaR | 15,406.38 | GBP |
-| Expected Shortfall | 18,677.04 | GBP |
-| Worst simulated loss | 23,412.92 | GBP |
-| Best simulated profit | 22,454.92 | GBP |
-| VaR budget utilisation | 154.06 | % |
-| ES budget utilisation | 186.77 | % |
-| Maximum volume by VaR | 64.91 | MWh |
-| Maximum volume by Expected Shortfall | 53.54 | MWh |
-| Binding maximum permissible volume | 53.54 | MWh |
+| Scenario VaR | 3,096.97 | GBP |
+| Expected Shortfall | 5,761.65 | GBP |
+| Worst simulated loss | 12,025.63 | GBP |
+| Best simulated profit | 28,292.64 | GBP |
+| VaR budget utilisation | 30.97 | % |
+| ES budget utilisation | 57.62 | % |
+| Maximum volume by VaR | 322.90 | MWh |
+| Maximum volume by Expected Shortfall | 173.56 | MWh |
+| Binding maximum permissible volume | 173.56 | MWh |
 
 ![Risk position limits](plots/07_risk_position_limits.png)
 

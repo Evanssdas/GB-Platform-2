@@ -1,0 +1,15 @@
+metric,value,unit
+Paper capital,500000.0,GBP
+Daily VaR appetite,2.0,% capital
+Daily risk budget,10000.0,GBP
+Confidence level,95.0,%
+Reference position,100.0,MWh
+Scenario VaR,3096.9680439989907,GBP
+Expected Shortfall,5761.650028405469,GBP
+Worst simulated loss,12025.627548180666,GBP
+Best simulated profit,28292.63903041379,GBP
+VaR budget utilisation,30.969680439989908,%
+ES budget utilisation,57.61650028405469,%
+Maximum volume by VaR,322.8964541425297,MWh
+Maximum volume by Expected Shortfall,173.5613921480665,MWh
+Binding maximum permissible volume,173.5613921480665,MWh
