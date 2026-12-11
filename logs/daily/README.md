@@ -4,6 +4,7 @@ Each dated folder preserves the 30-minute forecast table, plots, model metadata 
 
 | Delivery day | Forecast report | Grading | Model MAE | Persistence MAE | Improvement | P10–P90 coverage |
 |---|---|---|---:|---:|---:|---:|
+| 2026-12-12 | [2026-12-12](2026-12-12/README.md) | Pending | — | — | — | — |
 | 2026-12-11 | [2026-12-11](2026-12-11/README.md) | Pending | — | — | — | — |
 | 2026-12-09 | [2026-12-09](2026-12-09/README.md) | Graded (48 periods) | 62.99 | 60.01 | -4.96% | 0.083 |
 | 2026-12-04 | [2026-12-04](2026-12-04/README.md) | Graded (48 periods) | 162.41 | 51.50 | -215.35% | 0.000 |

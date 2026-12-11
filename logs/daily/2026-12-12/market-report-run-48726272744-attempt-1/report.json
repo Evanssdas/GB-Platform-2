@@ -1,0 +1,111 @@
+{
+  "workflow_revision": "daily-market-report-v1",
+  "model_version": "core-12m-operational-v1",
+  "model_profile": "core_without_battery",
+  "delivery_date": "2026-12-12",
+  "issue_time_utc": "2026-12-11T06:11:04.396400+00:00",
+  "github_run_id": "48726272744",
+  "github_run_attempt": "1",
+  "monte_carlo_scenarios": 1000,
+  "period_count": 48,
+  "component_sources": {
+    "demand_mw": "fallback_d7",
+    "embedded_wind_mw": "model",
+    "embedded_solar_mw": "model",
+    "transmission_wind_mw": "model",
+    "nuclear_mw": "fallback_d7",
+    "net_import_mw": "model",
+    "inertia_gvas": "model"
+  },
+  "risk_and_position_limits": {
+    "paper_capital_gbp": 500000.0,
+    "var_budget_fraction": 0.02,
+    "daily_risk_budget_gbp": 10000.0,
+    "confidence_level": 0.95,
+    "reference_position_mwh": 100.0,
+    "reference_scenario_var_gbp": 1295.121596798821,
+    "reference_expected_shortfall_gbp": 1994.6502027471493,
+    "reference_worst_loss_gbp": 4462.919030782616,
+    "reference_best_profit_gbp": 8269.045625974142,
+    "reference_var_budget_utilisation_percent": 12.95121596798821,
+    "reference_es_budget_utilisation_percent": 19.946502027471492,
+    "maximum_volume_var_mwh": 772.1282715628562,
+    "maximum_volume_expected_shortfall_mwh": 501.3410364497702,
+    "maximum_volume_binding_mwh": 501.3410364497702
+  },
+  "peaks": {
+    "peak_demand": {
+      "value": 37412.0,
+      "timestamp_local": "2026-12-12 18:00 GMT"
+    },
+    "peak_total_wind": {
+      "value": 19580.438370935,
+      "timestamp_local": "2026-12-12 23:00 GMT"
+    },
+    "peak_solar": {
+      "value": 2178.0016336312897,
+      "timestamp_local": "2026-12-12 11:00 GMT"
+    },
+    "minimum_nuclear": {
+      "value": 4076.0,
+      "timestamp_local": "2026-12-12 01:30 GMT"
+    },
+    "peak_residual_after_nuclear": {
+      "value": 18979.511589090245,
+      "timestamp_local": "2026-12-12 18:00 GMT"
+    },
+    "peak_net_system_short": {
+      "value": 15494.647061800293,
+      "timestamp_local": "2026-12-12 18:00 GMT"
+    },
+    "peak_p50_price": {
+      "value": 91.83860022000884,
+      "timestamp_local": "2026-12-12 17:30 GMT"
+    },
+    "minimum_p50_price": {
+      "value": 43.87793680041557,
+      "timestamp_local": "2026-12-12 23:30 GMT"
+    }
+  },
+  "daily_system_energy": [
+    {
+      "metric": "Demand energy",
+      "value": 719279.0,
+      "unit": "MWh"
+    },
+    {
+      "metric": "Total wind energy",
+      "value": 255140.1699540724,
+      "unit": "MWh"
+    },
+    {
+      "metric": "Solar energy",
+      "value": 9947.724057755671,
+      "unit": "MWh"
+    },
+    {
+      "metric": "Nuclear energy",
+      "value": 101683.0,
+      "unit": "MWh"
+    },
+    {
+      "metric": "Net import energy",
+      "value": 80520.98463946869,
+      "unit": "MWh"
+    }
+  ],
+  "price_summary": {
+    "p50_min_gbp_mwh": 43.87793680041557,
+    "p50_mean_gbp_mwh": 80.46123740080344,
+    "p50_max_gbp_mwh": 91.83860022000884,
+    "maximum_negative_price_probability": 0.0
+  },
+  "definitions": {
+    "total_wind_mw": "embedded_wind_mw + transmission_wind_mw",
+    "residual_before_nuclear_mw": "demand_mw - total_wind_mw - embedded_solar_mw",
+    "residual_after_nuclear_mw": "residual_before_nuclear_mw - nuclear_mw",
+    "net_system_short_mw": "residual_after_nuclear_mw - net_import_mw",
+    "maximum_volume_var_mwh": "reference_position_mwh * daily_risk_budget_gbp / reference_scenario_var_gbp",
+    "maximum_volume_binding_mwh": "minimum of VaR-based and Expected-Shortfall-based maximum volumes"
+  }
+}
