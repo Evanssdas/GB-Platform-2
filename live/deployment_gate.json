@@ -4,22 +4,22 @@
   "mode": "shadow_only",
   "metrics": {
     "model_version": "core-12m-operational-v1",
-    "graded_periods": 4226,
-    "comparable_persistence_periods": 4226,
-    "graded_delivery_days": 88,
+    "graded_periods": 4274,
+    "comparable_persistence_periods": 4274,
+    "graded_delivery_days": 89,
     "first_delivery_date": "2026-08-01",
-    "last_delivery_date": "2026-12-16",
-    "model_mae_gbp_mwh": 69.47741222164713,
-    "persistence_mae_gbp_mwh": 43.14508991954567,
-    "improvement_percent": -61.0320255472972,
-    "p10_p90_coverage": 0.08258400378608613,
+    "last_delivery_date": "2026-12-17",
+    "model_mae_gbp_mwh": 68.84247686665695,
+    "persistence_mae_gbp_mwh": 42.805276087973795,
+    "improvement_percent": -60.82708291653409,
+    "p10_p90_coverage": 0.08937763219466542,
     "minimum_lead_hours": 1.4666666666666666
   },
   "gates": {
     "minimum_shadow_days": {
       "passed": true,
       "required": 30,
-      "observed": 88
+      "observed": 89
     },
     "consecutive_delivery_days": {
       "passed": false,
@@ -88,7 +88,7 @@
     "beats_persistence": {
       "passed": false,
       "required_improvement_percent": 5.0,
-      "observed_improvement_percent": -61.0320255472972
+      "observed_improvement_percent": -60.82708291653409
     },
     "interval_coverage": {
       "passed": false,
@@ -96,7 +96,7 @@
         0.7,
         0.9
       ],
-      "observed": 0.08258400378608613
+      "observed": 0.08937763219466542
     }
   },
   "warning": "Passing this software gate supports controlled human review; it is not financial advice or an autonomous trading authorisation."
