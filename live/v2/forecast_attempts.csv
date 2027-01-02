@@ -46,3 +46,4 @@ delivery_date,issue_time_utc,github_run_id,features_step,issue_step,model_versio
 2026-12-31,2026-12-30T12:46:57.031013+00:00,52752971967,success,success,core-regime-operational-v2
 2027-01-01,2026-12-31T13:01:45.296041+00:00,52969273868,success,success,core-regime-operational-v2
 2027-01-02,2027-01-01T13:37:06.691856+00:00,53146020807,success,success,core-regime-operational-v2
+2027-01-03,2027-01-02T12:09:24.770321+00:00,53295283997,success,success,core-regime-operational-v2
